@@ -114,7 +114,13 @@ function solveProtocolBaseline(items, budgetJt, scheme) {
     const p = scheme.wh * it.heat_proxy_score + scheme.wf * it.flood_proxy_score + scheme.wt * it.transit_access_score
     return { ...it, activeScore: p, impact: p * it.delta_q_ls }
   })
-  const ordered = [...scored].sort((a, b) => (b.units_100m - a.units_100m) || (b.capex_jt - a.capex_jt))
+  // Match Python baseline_protokol exactly: widest/longest arterial corridors first without dual risk scoring
+  const ordered = [...scored].sort(
+    (a, b) =>
+      (b.units_100m - a.units_100m) ||
+      (b.capex_jt - a.capex_jt) ||
+      ((b.osm_length_m || 0) - (a.osm_length_m || 0))
+  )
   const chosen = []
   let spent = 0
   for (const it of ordered) {
