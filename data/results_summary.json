@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "project": "TEDUH-FLOW (IYIEC 2027)",
+    "total_corridors_analyzed": 60,
+    "total_network_length_m": 17400,
+    "total_capex_all_corridors_jt": 63060.0,
+    "hub_stats": {
+      "TNA": {
+        "hub_name": "Stasiun Tanah Abang",
+        "total_osm_ways_ge_65m": 167,
+        "selected_corridors": 20,
+        "osm_buildings_in_550m": 3316,
+        "osm_transit_nodes_in_550m": 68,
+        "osm_green_features_in_550m": 4
+      },
+      "MGR": {
+        "hub_name": "Stasiun Manggarai",
+        "total_osm_ways_ge_65m": 125,
+        "selected_corridors": 20,
+        "osm_buildings_in_550m": 2925,
+        "osm_transit_nodes_in_550m": 31,
+        "osm_green_features_in_550m": 8
+      },
+      "KML": {
+        "hub_name": "Simpul Kampung Melayu-Cawang",
+        "total_osm_ways_ge_65m": 143,
+        "selected_corridors": 20,
+        "osm_buildings_in_550m": 3725,
+        "osm_transit_nodes_in_550m": 46,
+        "osm_green_features_in_550m": 3
+      }
+    },
+    "data_provenance": {
+      "street_network_and_transit": "OpenStreetMap Overpass API (real ways, buildings, trees, transit nodes within 550 m radius of 3 Jakarta transit hubs)",
+      "climate_and_rain": "NASA POWER Daily API 2021-2025 (1,826 days real meteorological series)",
+      "elevation": "Open-Meteo SRTM 30m DEM API (real ground elevation per segment centroid)",
+      "status_disclaimer": "Spatial estimate & pre-validation model; requires in-situ microclimate (UTCI/WBGT) and utility survey during 100 m pilot."
+    }
+  },
+  "climate_nasa_power": {
+    "TNA": {
+      "hub_name": "Stasiun Tanah Abang",
+      "n_days": 1826,
+      "period": "2021-01-01 to 2025-12-31",
+      "t2m_mean_c": 27.64,
+      "t2m_max_mean_c": 29.72,
+      "t2m_max_p95_c": 31.59,
+      "t2m_max_abs_c": 33.88,
+      "rh2m_mean_pct": 82.11,
+      "solar_mean_kwh_m2_day": 4.61,
+      "solar_p90_kwh_m2_day": 5.64,
+      "days_solar_gt_6": 85,
+      "annual_rain_mm": 2449.0,
+      "rain_max_daily_mm": 104.9,
+      "days_rain_gt_20mm": 114,
+      "days_rain_gt_50mm": 14,
+      "days_rain_gt_100mm": 1
+    },
+    "MGR": {
+      "hub_name": "Stasiun Manggarai",
+      "n_days": 1826,
+      "period": "2021-01-01 to 2025-12-31",
+      "t2m_mean_c": 27.64,
+      "t2m_max_mean_c": 29.72,
+      "t2m_max_p95_c": 31.59,
+      "t2m_max_abs_c": 33.88,
+      "rh2m_mean_pct": 82.11,
+      "solar_mean_kwh_m2_day": 4.61,
+      "solar_p90_kwh_m2_day": 5.64,
+      "days_solar_gt_6": 85,
+      "annual_rain_mm": 2449.0,
+      "rain_max_daily_mm": 104.9,
+      "days_rain_gt_20mm": 114,
+      "days_rain_gt_50mm": 14,
+      "days_rain_gt_100mm": 1
+    },
+    "KML": {
+      "hub_name": "Simpul Kampung Melayu-Cawang",
+      "n_days": 1826,
+      "period": "2021-01-01 to 2025-12-31",
+      "t2m_mean_c": 27.64,
+      "t2m_max_mean_c": 29.72,
+      "t2m_max_p95_c": 31.59,
+      "t2m_max_abs_c": 33.88,
+      "rh2m_mean_pct": 82.11,
+      "solar_mean_kwh_m2_day": 4.61,
+      "solar_p90_kwh_m2_day": 5.64,
+      "days_solar_gt_6": 85,
+      "annual_rain_mm": 2449.0,
+      "rain_max_daily_mm": 104.9,
+      "days_rain_gt_20mm": 114,
+      "days_rain_gt_50mm": 14,
+      "days_rain_gt_100mm": 1
+    }
+  },
+  "typology_specs": {
+    "Tipe A": {
+      "width_m": 1.8,
+      "capex_jt": 275.0,
+      "opex_jt": 18.0,
+      "c_tf": 0.35,
+      "albedo": 0.4,
+      "bg_share": 0.4
+    },
+    "Tipe B": {
+      "width_m": 2.8,
+      "capex_jt": 395.0,
+      "opex_jt": 24.0,
+      "c_tf": 0.35,
+      "albedo": 0.45,
+      "bg_share": 0.65
+    },
+    "Tipe C": {
+      "width_m": 4.0,
+      "capex_jt": 560.0,
+      "opex_jt": 32.0,
+      "c_tf": 0.35,
+      "albedo": 0.5,
+      "bg_share": 0.75
+    }
+  },
+  "baseline_beton": {
+    "width_m": 2.8,
+    "capex_jt": 220.0,
+    "opex_jt": 9.0,
+    "c_konv": 0.9
+  },
+  "budget_scenarios": {
+    "Rp5M": {
+      "budget_jt": 5000.0,
+      "teduh_flow_milp": {
+        "n_corridors": 4,
+        "total_length_m": 1200,
+        "total_capex_jt": 4875.0,
+        "total_opex_yr_jt": 294.0,
+        "total_tco_10yr_jt": 7815.0,
+        "total_delta_q_ls": 52.29,
+        "total_v_pori_eff_m3": 231.8,
+        "total_v_pori_full_m3": 359.1,
+        "mean_risk_score_100": 73.78,
+        "weighted_risk_impact": 38.69,
+        "type_counts": {
+          "Tipe A": 1,
+          "Tipe B": 2,
+          "Tipe C": 1
+        },
+        "hub_counts": {
+          "TNA": 3,
+          "MGR": 1,
+          "KML": 0
+        }
+      },
+      "baseline_protokol": {
+        "n_corridors": 3,
+        "total_length_m": 900,
+        "total_capex_jt": 4545.0,
+        "total_opex_yr_jt": 264.0,
+        "total_tco_10yr_jt": 7185.0,
+        "total_delta_q_ls": 49.54,
+        "total_v_pori_eff_m3": 246.3,
+        "total_v_pori_full_m3": 340.2,
+        "mean_risk_score_100": 40.54,
+        "weighted_risk_impact": 19.79,
+        "type_counts": {
+          "Tipe A": 0,
+          "Tipe B": 1,
+          "Tipe C": 2
+        },
+        "hub_counts": {
+          "TNA": 0,
+          "MGR": 1,
+          "KML": 2
+        }
+      },
+      "baseline_transit_only": {
+        "n_corridors": 3,
+        "total_length_m": 900,
+        "total_capex_jt": 4545.0,
+        "total_opex_yr_jt": 264.0,
+        "total_tco_10yr_jt": 7185.0,
+        "total_delta_q_ls": 49.54,
+        "total_v_pori_eff_m3": 246.3,
+        "total_v_pori_full_m3": 340.2,
+        "mean_risk_score_100": 63.06,
+        "weighted_risk_impact": 31.92,
+        "type_counts": {
+          "Tipe A": 0,
+          "Tipe B": 1,
+          "Tipe C": 2
+        },
+        "hub_counts": {
+          "TNA": 1,
+          "MGR": 1,
+          "KML": 1
+        }
+      },
+      "gain_vs_protokol_impact_pct": 95.5,
+      "gain_vs_protokol_dq_pct": 5.6,
+      "gain_vs_transit_impact_pct": 21.2
+    },
+    "Rp10M": {
+      "budget_jt": 10000.0,
+      "teduh_flow_milp": {
+        "n_corridors": 7,
+        "total_length_m": 2100,
+        "total_capex_jt": 9915.0,
+        "total_opex_yr_jt": 582.0,
+        "total_tco_10yr_jt": 15735.0,
+        "total_delta_q_ls": 107.34,
+        "total_v_pori_eff_m3": 515.3,
+        "total_v_pori_full_m3": 737.1,
+        "mean_risk_score_100": 71.91,
+        "weighted_risk_impact": 76.91,
+        "type_counts": {
+          "Tipe A": 1,
+          "Tipe B": 2,
+          "Tipe C": 4
+        },
+        "hub_counts": {
+          "TNA": 4,
+          "MGR": 1,
+          "KML": 2
+        }
+      },
+      "baseline_protokol": {
+        "n_corridors": 6,
+        "total_length_m": 1800,
+        "total_capex_jt": 9585.0,
+        "total_opex_yr_jt": 552.0,
+        "total_tco_10yr_jt": 15105.0,
+        "total_delta_q_ls": 104.59,
+        "total_v_pori_eff_m3": 529.8,
+        "total_v_pori_full_m3": 718.2,
+        "mean_risk_score_100": 46.18,
+        "weighted_risk_impact": 48.31,
+        "type_counts": {
+          "Tipe A": 0,
+          "Tipe B": 1,
+          "Tipe C": 5
+        },
+        "hub_counts": {
+          "TNA": 0,
+          "MGR": 2,
+          "KML": 4
+        }
+      },
+      "baseline_transit_only": {
+        "n_corridors": 7,
+        "total_length_m": 2100,
+        "total_capex_jt": 9555.0,
+        "total_opex_yr_jt": 564.0,
+        "total_tco_10yr_jt": 15195.0,
+        "total_delta_q_ls": 102.76,
+        "total_v_pori_eff_m3": 480.7,
+        "total_v_pori_full_m3": 705.6,
+        "mean_risk_score_100": 60.69,
+        "weighted_risk_impact": 62.8,
+        "type_counts": {
+          "Tipe A": 2,
+          "Tipe B": 1,
+          "Tipe C": 4
+        },
+        "hub_counts": {
+          "TNA": 3,
+          "MGR": 1,
+          "KML": 3
+        }
+      },
+      "gain_vs_protokol_impact_pct": 59.2,
+      "gain_vs_protokol_dq_pct": 2.6,
+      "gain_vs_transit_impact_pct": 22.5
+    },
+    "Rp15M": {
+      "budget_jt": 15000.0,
+      "teduh_flow_milp": {
+        "n_corridors": 11,
+        "total_length_m": 3300,
+        "total_capex_jt": 14925.0,
+        "total_opex_yr_jt": 882.0,
+        "total_tco_10yr_jt": 23745.0,
+        "total_delta_q_ls": 160.56,
+        "total_v_pori_eff_m3": 749.7,
+        "total_v_pori_full_m3": 1102.5,
+        "mean_risk_score_100": 70.37,
+        "weighted_risk_impact": 112.25,
+        "type_counts": {
+          "Tipe A": 3,
+          "Tipe B": 2,
+          "Tipe C": 6
+        },
+        "hub_counts": {
+          "TNA": 8,
+          "MGR": 1,
+          "KML": 2
+        }
+      },
+      "baseline_protokol": {
+        "n_corridors": 9,
+        "total_length_m": 2700,
+        "total_capex_jt": 14625.0,
+        "total_opex_yr_jt": 840.0,
+        "total_tco_10yr_jt": 23025.0,
+        "total_delta_q_ls": 159.64,
+        "total_v_pori_eff_m3": 813.3,
+        "total_v_pori_full_m3": 1096.2,
+        "mean_risk_score_100": 52.06,
+        "weighted_risk_impact": 83.45,
+        "type_counts": {
+          "Tipe A": 0,
+          "Tipe B": 1,
+          "Tipe C": 8
+        },
+        "hub_counts": {
+          "TNA": 3,
+          "MGR": 2,
+          "KML": 4
+        }
+      },
+      "baseline_transit_only": {
+        "n_corridors": 11,
+        "total_length_m": 3200,
+        "total_capex_jt": 14650.0,
+        "total_opex_yr_jt": 864.0,
+        "total_tco_10yr_jt": 23290.0,
+        "total_delta_q_ls": 157.8,
+        "total_v_pori_eff_m3": 742.1,
+        "total_v_pori_full_m3": 1083.6,
+        "mean_risk_score_100": 62.78,
+        "weighted_risk_impact": 98.11,
+        "type_counts": {
+          "Tipe A": 3,
+          "Tipe B": 2,
+          "Tipe C": 6
+        },
+        "hub_counts": {
+          "TNA": 6,
+          "MGR": 2,
+          "KML": 3
+        }
+      },
+      "gain_vs_protokol_impact_pct": 34.5,
+      "gain_vs_protokol_dq_pct": 0.6,
+      "gain_vs_transit_impact_pct": 14.4
+    }
+  },
+  "sensitivity_3_schemes": {
+    "S1_Utama": {
+      "label": "Skema 1: Rancangan Utama (0,35 Panas / 0,35 Genangan / 0,30 Transit)",
+      "spearman_rho_vs_S1": 1.0,
+      "spearman_p_value": 0.0,
+      "top15_overlap_pct": 100.0,
+      "milp_10m_jaccard_pct": 100.0,
+      "milp_10m_summary": {
+        "n_corridors": 7,
+        "total_length_m": 2100,
+        "total_capex_jt": 9915.0,
+        "total_opex_yr_jt": 582.0,
+        "total_tco_10yr_jt": 15735.0,
+        "total_delta_q_ls": 107.34,
+        "total_v_pori_eff_m3": 515.3,
+        "total_v_pori_full_m3": 737.1,
+        "mean_risk_score_100": 71.91,
+        "weighted_risk_impact": 76.91,
+        "type_counts": {
+          "Tipe A": 1,
+          "Tipe B": 2,
+          "Tipe C": 4
+        },
+        "hub_counts": {
+          "TNA": 4,
+          "MGR": 1,
+          "KML": 2
+        }
+      }
+    },
+    "S2_Merata": {
+      "label": "Skema 2: Bobot Merata (0,33 / 0,33 / 0,34)",
+      "spearman_rho_vs_S1": 0.9984,
+      "spearman_p_value": 2.0288723446620534e-74,
+      "top15_overlap_pct": 100.0,
+      "milp_10m_jaccard_pct": 100.0,
+      "milp_10m_summary": {
+        "n_corridors": 7,
+        "total_length_m": 2100,
+        "total_capex_jt": 9915.0,
+        "total_opex_yr_jt": 582.0,
+        "total_tco_10yr_jt": 15735.0,
+        "total_delta_q_ls": 107.34,
+        "total_v_pori_eff_m3": 515.3,
+        "total_v_pori_full_m3": 737.1,
+        "mean_risk_score_100": 72.29,
+        "weighted_risk_impact": 77.43,
+        "type_counts": {
+          "Tipe A": 1,
+          "Tipe B": 2,
+          "Tipe C": 4
+        },
+        "hub_counts": {
+          "TNA": 4,
+          "MGR": 1,
+          "KML": 2
+        }
+      }
+    },
+    "S3_Genangan": {
+      "label": "Skema 3: Dominan Mitigasi Genangan (0,20 Panas / 0,60 Genangan / 0,20 Transit)",
+      "spearman_rho_vs_S1": 0.9462,
+      "spearman_p_value": 4.159018184771636e-30,
+      "top15_overlap_pct": 100.0,
+      "milp_10m_jaccard_pct": 50.0,
+      "milp_10m_summary": {
+        "n_corridors": 8,
+        "total_length_m": 2400,
+        "total_capex_jt": 9885.0,
+        "total_opex_yr_jt": 594.0,
+        "total_tco_10yr_jt": 15825.0,
+        "total_delta_q_ls": 105.51,
+        "total_v_pori_eff_m3": 466.2,
+        "total_v_pori_full_m3": 724.5,
+        "mean_risk_score_100": 70.72,
+        "weighted_risk_impact": 74.15,
+        "type_counts": {
+          "Tipe A": 3,
+          "Tipe B": 2,
+          "Tipe C": 3
+        },
+        "hub_counts": {
+          "TNA": 7,
+          "MGR": 1,
+          "KML": 0
+        }
+      }
+    }
+  },
+  "top_10_corridors": [
+    {
+      "seg_id": "TNA-496038079",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Jalan Aipda Karel Satsuit Tubun I",
+      "tipologi": "Tipe C",
+      "modular_length_m": 300,
+      "elevation_m": 8.0,
+      "dist_transit_m": 89.6,
+      "bldg_count_100m": 227,
+      "green_count_100m": 0,
+      "teduh_score_100": 78.22,
+      "delta_q_ls": 18.35,
+      "v_pori_eff_m3": 94.5,
+      "capex_jt": 1680.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "TNA-28874827",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Jalan Kota Bambu Utara I",
+      "tipologi": "Tipe A",
+      "modular_length_m": 300,
+      "elevation_m": 8.0,
+      "dist_transit_m": 241.7,
+      "bldg_count_100m": 263,
+      "green_count_100m": 0,
+      "teduh_score_100": 76.66,
+      "delta_q_ls": 8.26,
+      "v_pori_eff_m3": 22.68,
+      "capex_jt": 825.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "TNA-384642555",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Ruas Unclassified #384642555",
+      "tipologi": "Tipe A",
+      "modular_length_m": 200,
+      "elevation_m": 7.0,
+      "dist_transit_m": 85.4,
+      "bldg_count_100m": 117,
+      "green_count_100m": 0,
+      "teduh_score_100": 74.44,
+      "delta_q_ls": 5.5,
+      "v_pori_eff_m3": 15.12,
+      "capex_jt": 550.0,
+      "selected_Rp10M_MILP": 0
+    },
+    {
+      "seg_id": "TNA-28874826",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Jalan Kota Bambu Utara II",
+      "tipologi": "Tipe A",
+      "modular_length_m": 300,
+      "elevation_m": 9.0,
+      "dist_transit_m": 253.6,
+      "bldg_count_100m": 256,
+      "green_count_100m": 0,
+      "teduh_score_100": 72.94,
+      "delta_q_ls": 8.26,
+      "v_pori_eff_m3": 22.68,
+      "capex_jt": 825.0,
+      "selected_Rp10M_MILP": 0
+    },
+    {
+      "seg_id": "TNA-28799323",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Jalan Kota Bambu",
+      "tipologi": "Tipe C",
+      "modular_length_m": 300,
+      "elevation_m": 2.0,
+      "dist_transit_m": 14.4,
+      "bldg_count_100m": 19,
+      "green_count_100m": 0,
+      "teduh_score_100": 70.86,
+      "delta_q_ls": 18.35,
+      "v_pori_eff_m3": 94.5,
+      "capex_jt": 1680.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "MGR-766273416",
+      "hub_name": "Stasiun Manggarai",
+      "street_name": "Jalan Manggarai Utara II",
+      "tipologi": "Tipe B",
+      "modular_length_m": 300,
+      "elevation_m": 12.0,
+      "dist_transit_m": 56.2,
+      "bldg_count_100m": 81,
+      "green_count_100m": 0,
+      "teduh_score_100": 70.7,
+      "delta_q_ls": 12.84,
+      "v_pori_eff_m3": 57.33,
+      "capex_jt": 1185.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "KML-487643185",
+      "hub_name": "Simpul Kampung Melayu-Cawang",
+      "street_name": "Jalan Jenderal Basuki Rahmat",
+      "tipologi": "Tipe C",
+      "modular_length_m": 300,
+      "elevation_m": 16.0,
+      "dist_transit_m": 42.8,
+      "bldg_count_100m": 95,
+      "green_count_100m": 0,
+      "teduh_score_100": 69.7,
+      "delta_q_ls": 18.35,
+      "v_pori_eff_m3": 94.5,
+      "capex_jt": 1680.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "TNA-1023523166",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Jalan Kota Bambu Utara",
+      "tipologi": "Tipe B",
+      "modular_length_m": 300,
+      "elevation_m": 10.0,
+      "dist_transit_m": 220.9,
+      "bldg_count_100m": 169,
+      "green_count_100m": 0,
+      "teduh_score_100": 69.55,
+      "delta_q_ls": 12.84,
+      "v_pori_eff_m3": 57.33,
+      "capex_jt": 1185.0,
+      "selected_Rp10M_MILP": 1
+    },
+    {
+      "seg_id": "TNA-1083090154",
+      "hub_name": "Stasiun Tanah Abang",
+      "street_name": "Ruas Footway #1083090154",
+      "tipologi": "Tipe A",
+      "modular_length_m": 300,
+      "elevation_m": 4.0,
+      "dist_transit_m": 41.7,
+      "bldg_count_100m": 68,
+      "green_count_100m": 0,
+      "teduh_score_100": 69.1,
+      "delta_q_ls": 8.26,
+      "v_pori_eff_m3": 22.68,
+      "capex_jt": 825.0,
+      "selected_Rp10M_MILP": 0
+    },
+    {
+      "seg_id": "KML-791643154",
+      "hub_name": "Simpul Kampung Melayu-Cawang",
+      "street_name": "Jalan Otto Iskandar Dinata",
+      "tipologi": "Tipe C",
+      "modular_length_m": 300,
+      "elevation_m": 17.0,
+      "dist_transit_m": 17.1,
+      "bldg_count_100m": 162,
+      "green_count_100m": 0,
+      "teduh_score_100": 67.68,
+      "delta_q_ls": 18.35,
+      "v_pori_eff_m3": 94.5,
+      "capex_jt": 1680.0,
+      "selected_Rp10M_MILP": 1
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "nayla_verified": [
+    {
+      "doi": "10.3390/buildings15040613",
+      "year": 2025,
+      "journal": "Buildings",
+      "volume": "15",
+      "issue": "4",
+      "page": "613",
+      "authors": [
+        "Lai, Bin",
+        "Fu, Jian-Ming",
+        "Guo, Cheng-Kai",
+        "Zhang, Dan-Yin",
+        "Wu, Zhi-Gang"
+      ],
+      "title": "Street Geometry Factors Influencing Outdoor Pedestrian Thermal Comfort in a Historic District"
+    },
+    {
+      "doi": "10.3390/su13020468",
+      "year": 2021,
+      "journal": "Sustainability",
+      "volume": "13",
+      "issue": "2",
+      "page": "468",
+      "authors": [
+        "Shata, Randa Osama",
+        "Mahmoud, Ayman Hassaan",
+        "Fahmy, Mohammad"
+      ],
+      "title": "Correlating the Sky View Factor with the Pedestrian Thermal Environment in a Hot Arid University Campus Plaza"
+    },
+    {
+      "doi": "10.3390/urbansci9110473",
+      "year": 2025,
+      "journal": "Urban Science",
+      "volume": "9",
+      "issue": "11",
+      "page": "473",
+      "authors": [
+        "Chen, Chi-Feng",
+        "Lin, Cheng-Han",
+        "Lin, Jen-Yang"
+      ],
+      "title": "A 4-Year Field Experiment on an Urban Permeable Sidewalk on Its Runoff and Surface Temperature Performance"
+    },
+    {
+      "doi": "10.3390/infrastructures11010005",
+      "year": 2025,
+      "journal": "Infrastructures",
+      "volume": "11",
+      "issue": "1",
+      "page": "5",
+      "authors": [
+        "Joshi, Tejas",
+        "Machchhoya, Jeet",
+        "Dave, Urmil",
+        "Costel, Plescan",
+        "Shah, Vedanshi"
+      ],
+      "title": "Mitigating Urban Heat Island Effects Through Thermally Efficient Concrete Paver Blocks for Sustainable Infrastructure"
+    },
+    {
+      "doi": "10.3390/su172310603",
+      "year": 2025,
+      "journal": "Sustainability",
+      "volume": "17",
+      "issue": "23",
+      "page": "10603",
+      "authors": [
+        "Hasibuan, Hayati Sari",
+        "Permana, Chrisna T.",
+        "Elizandri, Bellanti Nur",
+        "Asrofani, Farha Widya",
+        "Harmain, Riza",
+        "Putra, Dimas Pramana"
+      ],
+      "title": "Sustainable Mobility in Jakarta’s Transit-Oriented Development: Energy Savings and Emission Reduction Strategies"
+    },
+    {
+      "doi": "10.3390/urbansci10010019",
+      "year": 2026,
+      "journal": "Urban Science",
+      "volume": "10",
+      "issue": "1",
+      "page": "19",
+      "authors": [
+        "Endo, Kei",
+        "Taira, Yasushi",
+        "Kanazuka, Takumi"
+      ],
+      "title": "Exploratory Research on Factors Affecting User Satisfaction of an Urban Railway System in a Developing Country: The Case of Jakarta Mass Rapid Transit (MRT) in Indonesia"
+    }
+  ],
+  "oa_candidates": {
+    "bioswale_runoff_tss": [
+      {
+        "doi": "10.3390/w13172361",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 49,
+        "journal": "Water",
+        "title": "Evaluation of Pollutant Removal Efficiency by Small-Scale Nature-Based Solutions Focusing on Bio-Retention Cells, Vegetative Swale and Porous Pavement"
+      },
+      {
+        "doi": "10.1016/j.watres.2024.121676",
+        "year": 2024,
+        "oa_status": "hybrid",
+        "cited": 45,
+        "journal": "Water Research",
+        "title": "A deep dive into green infrastructure failures using fault tree analysis"
+      },
+      {
+        "doi": "10.3390/su13137258",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 32,
+        "journal": "Sustainability",
+        "title": "Sustainable Urban Drainage Systems in Spain: Analysis of the Research on SUDS Based on Climatology"
+      },
+      {
+        "doi": "10.3390/land14040736",
+        "year": 2025,
+        "oa_status": "gold",
+        "cited": 31,
+        "journal": "Land",
+        "title": "Sustainable Stormwater Management and Bioretention: An Overview of Reviews of the Last 10 Years"
+      },
+      {
+        "doi": "10.1007/s11252-021-01179-3",
+        "year": 2021,
+        "oa_status": "hybrid",
+        "cited": 28,
+        "journal": "Urban Ecosystems",
+        "title": "Phase II MS4 challenges: moving toward effective stormwater management for small municipalities"
+      },
+      {
+        "doi": "10.3390/su16198530",
+        "year": 2024,
+        "oa_status": "gold",
+        "cited": 19,
+        "journal": "Sustainability",
+        "title": "The Impact of Green Infrastructure on the Quality of Stormwater and Environmental Risk"
+      }
+    ],
+    "permeable_clogging_maintenance": [
+      {
+        "doi": "10.1016/j.dibe.2023.100177",
+        "year": 2023,
+        "oa_status": "gold",
+        "cited": 572,
+        "journal": "Developments in the Built Environment",
+        "title": "Smart materials and technologies for sustainable concrete construction"
+      },
+      {
+        "doi": "10.1186/s43065-021-00017-2",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 78,
+        "journal": "Journal of Infrastructure Preservation and Resilience",
+        "title": "Review of porous asphalt pavements in cold regions: the state of practice and case study repository in design, construction, and maintenance"
+      },
+      {
+        "doi": "10.2166/bgs.2022.019",
+        "year": 2022,
+        "oa_status": "gold",
+        "cited": 64,
+        "journal": "Blue-Green Systems",
+        "title": "Asset management for blue-green infrastructures: a scoping review"
+      },
+      {
+        "doi": "10.1016/j.scitotenv.2023.168236",
+        "year": 2023,
+        "oa_status": "hybrid",
+        "cited": 56,
+        "journal": "The Science of The Total Environment",
+        "title": "Mitigating tire wear particles and tire additive chemicals in stormwater with permeable pavements"
+      },
+      {
+        "doi": "10.3390/su142013061",
+        "year": 2022,
+        "oa_status": "gold",
+        "cited": 55,
+        "journal": "Sustainability",
+        "title": "Permeable Pavement Systems for Effective Management of Stormwater Quantity and Quality: A Bibliometric Analysis and Highlights of Recent Advancements"
+      },
+      {
+        "doi": "10.1016/j.conbuildmat.2022.127939",
+        "year": 2022,
+        "oa_status": "green",
+        "cited": 44,
+        "journal": "Construction and Building Materials",
+        "title": "Clogging and maintenance evaluation of pervious concrete pavements with recycled concrete aggregate"
+      }
+    ],
+    "jakarta_uhi_lst_landsat": [
+      {
+        "doi": "10.3389/frsc.2023.1281430",
+        "year": 2023,
+        "oa_status": "gold",
+        "cited": 235,
+        "journal": "Frontiers in Sustainable Cities",
+        "title": "Urban ecosystem services and climate change: a dynamic interplay"
+      },
+      {
+        "doi": "10.1016/j.gloenvcha.2021.102441",
+        "year": 2021,
+        "oa_status": "hybrid",
+        "cited": 210,
+        "journal": "Global Environmental Change",
+        "title": "Global long-term mapping of surface temperature shows intensified intra-city urban heat island extremes"
+      },
+      {
+        "doi": "10.1088/1748-9326/abdaed",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 122,
+        "journal": "Environmental Research Letters",
+        "title": "The relationship between land surface temperature and artificial impervious surface fraction in 682 global cities: spatiotemporal variations and drivers"
+      },
+      {
+        "doi": "10.1177/21582440231208851",
+        "year": 2023,
+        "oa_status": "gold",
+        "cited": 100,
+        "journal": "SAGE Open",
+        "title": "Study of Urban Heat Island Effect in Hangzhou Metropolitan Area Based on SW-TES Algorithm and Image Dichotomous Model"
+      },
+      {
+        "doi": "10.3390/rs13020323",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 96,
+        "journal": "Remote Sensing",
+        "title": "Seasonal Variations of Daytime Land Surface Temperature and Their Underlying Drivers over Wuhan, China"
+      },
+      {
+        "doi": "10.1016/j.scs.2024.105346",
+        "year": 2024,
+        "oa_status": "hybrid",
+        "cited": 90,
+        "journal": "Sustainable Cities and Society",
+        "title": "Impact of Urban built-up volume on Urban environment: A Case of Jakarta"
+      }
+    ],
+    "lst_air_temp_utci": [
+      {
+        "doi": "10.3389/fbuil.2021.721218",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 406,
+        "journal": "Frontiers in Built Environment",
+        "title": "Walkability and Its Relationships With Health, Sustainability, and Livability: Elements of Physical Environment and Evaluation Frameworks"
+      },
+      {
+        "doi": "10.1289/ehp11807",
+        "year": 2023,
+        "oa_status": "gold",
+        "cited": 347,
+        "journal": "Environmental Health Perspectives",
+        "title": "Humidity’s Role in Heat-Related Health Outcomes: A Heated Debate"
+      },
+      {
+        "doi": "10.1016/j.buildenv.2023.110334",
+        "year": 2023,
+        "oa_status": "green",
+        "cited": 330,
+        "journal": "Building and Environment",
+        "title": "Urban microclimate and its impact on built environment – A review"
+      },
+      {
+        "doi": "10.1007/s41748-021-00243-4",
+        "year": 2021,
+        "oa_status": "hybrid",
+        "cited": 271,
+        "journal": "Earth Systems and Environment",
+        "title": "Impact of Land Cover Changes on Land Surface Temperature and Human Thermal Comfort in Dhaka City of Bangladesh"
+      },
+      {
+        "doi": "10.1038/s41598-022-09049-4",
+        "year": 2022,
+        "oa_status": "gold",
+        "cited": 211,
+        "journal": "Scientific Reports",
+        "title": "Comparison of weather station and climate reanalysis data for modelling temperature-related mortality"
+      },
+      {
+        "doi": "10.1029/2020ef001848",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 169,
+        "journal": "Earth's Future",
+        "title": "Increasing Human‐Perceived Heat Stress Risks Exacerbated by Urbanization in China: A Comparative Study Based on Multiple Metrics"
+      }
+    ],
+    "osmnx_street_network": [
+      {
+        "doi": "10.1111/gean.70009",
+        "year": 2025,
+        "oa_status": "hybrid",
+        "cited": 402,
+        "journal": "Geographical Analysis",
+        "title": "Modeling and Analyzing Urban Networks and Amenities With OSMnx"
+      },
+      {
+        "doi": "10.1016/j.jtrangeo.2022.103521",
+        "year": 2022,
+        "oa_status": "hybrid",
+        "cited": 316,
+        "journal": "Journal of Transport Geography",
+        "title": "The 15-minute city for all? – Measuring individual and temporal variations in walking accessibility"
+      },
+      {
+        "doi": "10.1016/j.trc.2021.103371",
+        "year": 2021,
+        "oa_status": "green",
+        "cited": 247,
+        "journal": "Transportation Research Part C: Emerging Technologies",
+        "title": "Assessing bikeability with street view imagery and computer vision"
+      },
+      {
+        "doi": "10.1177/23998083221131044",
+        "year": 2022,
+        "oa_status": "hybrid",
+        "cited": 216,
+        "journal": "Environment and Planning B: Urban Analytics and City Science",
+        "title": "Disadvantaged communities have lower access to urban infrastructure"
+      },
+      {
+        "doi": "10.1016/j.compenvurbsys.2021.101706",
+        "year": 2021,
+        "oa_status": "green",
+        "cited": 211,
+        "journal": "Computers, Environment and Urban Systems",
+        "title": "Classification of urban morphology with deep learning: Application on urban vitality"
+      },
+      {
+        "doi": "10.1016/j.jum.2022.08.001",
+        "year": 2022,
+        "oa_status": "gold",
+        "cited": 205,
+        "journal": "Journal of Urban Management",
+        "title": "Smart city re-imagined: City planning and GeoAI in the age of big data"
+      }
+    ],
+    "milp_green_infrastructure": [
+      {
+        "doi": "10.3390/su13020928",
+        "year": 2021,
+        "oa_status": "gold",
+        "cited": 839,
+        "journal": "Sustainability",
+        "title": "15-Minute City: Decomposing the New Urban Planning Eutopia"
+      },
+      {
+        "doi": "10.1016/j.oneear.2022.04.007",
+        "year": 2022,
+        "oa_status": "hybrid",
+        "cited": 533,
+        "journal": "One Earth",
+        "title": "A social-ecological-technological systems framework for urban ecosystem services"
+      },
+      {
+        "doi": "10.1016/j.seares.2024.102504",
+        "year": 2024,
+        "oa_status": "gold",
+        "cited": 412,
+        "journal": "Journal of Sea Research",
+        "title": "Blue carbon and the role of mangroves in carbon sequestration: Its mechanisms, estimation, human impacts and conservation strategies for economic incentives"
+      },
+      {
+        "doi": "10.1016/j.scs.2023.104910",
+        "year": 2023,
+        "oa_status": "hybrid",
+        "cited": 387,
+        "journal": "Sustainable Cities and Society",
+        "title": "Resilience of urban social-ecological-technological systems (SETS): A review"
+      },
+      {
+        "doi": "10.1016/j.scs.2021.103452",
+        "year": 2021,
+        "oa_status": "hybrid",
+        "cited": 383,
+        "journal": "Sustainable Cities and Society",
+        "title": "Urban Transportation Networks Resilience: Indicators, Disturbances, and Assessment Methods"
+      },
+      {
+        "doi": "10.3389/fevo.2024.1440477",
+        "year": 2024,
+        "oa_status": "gold",
+        "cited": 365,
+        "journal": "Frontiers in Ecology and Evolution",
+        "title": "Urban green infrastructure: bridging biodiversity conservation and sustainable urban development through adaptive management approach"
+      }
+    ]
+  }
+}

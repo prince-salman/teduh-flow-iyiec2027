@@ -1,0 +1,9 @@
+node_modules/
+web/node_modules/
+web/dist/
+.vercel/
+web/.vercel/
+__pycache__/
+*.pyc
+output/*.pdf
+output/*.docx
