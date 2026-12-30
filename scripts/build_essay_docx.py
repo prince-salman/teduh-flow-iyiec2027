@@ -133,8 +133,8 @@ def add_chapter_heading(doc, title, page_break=False):
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
     pf.line_spacing = 1.5
-    pf.space_before = Pt(10 if not page_break else 0)
-    pf.space_after = Pt(4)
+    pf.space_before = Pt(6 if not page_break else 0)
+    pf.space_after = Pt(2)
     pf.keep_with_next = True
     if page_break:
         pf.page_break_before = True
@@ -152,8 +152,8 @@ def add_subheading(doc, title):
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
     pf.line_spacing = 1.5
-    pf.space_before = Pt(8)
-    pf.space_after = Pt(2)
+    pf.space_before = Pt(4)
+    pf.space_after = Pt(1)
     pf.keep_with_next = True
     r = p.add_run(title)
     r.bold = True
@@ -168,8 +168,8 @@ def add_table_caption(doc, label, desc):
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
     pf.line_spacing = 1.15
-    pf.space_before = Pt(8)
-    pf.space_after = Pt(3)
+    pf.space_before = Pt(4)
+    pf.space_after = Pt(2)
     pf.keep_with_next = True
     r1 = p.add_run(label + " ")
     r1.bold = True
@@ -183,9 +183,9 @@ def add_table_note(doc, note_text):
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
-    pf.line_spacing = 1.15
+    pf.line_spacing = 1.12
     pf.space_before = Pt(2)
-    pf.space_after = Pt(8)
+    pf.space_after = Pt(4)
     add_rich_runs(p, note_text, font_size=9.5, base_bold=False)
     return p
 
@@ -239,17 +239,17 @@ def add_academic_table(doc, headers, rows, col_widths_cm=None, font_size=9.5, al
 def add_figure(doc, img_path, width_cm, caption_label, caption_desc):
     p_img = doc.add_paragraph()
     p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_img.paragraph_format.space_before = Pt(8)
-    p_img.paragraph_format.space_after = Pt(3)
+    p_img.paragraph_format.space_before = Pt(4)
+    p_img.paragraph_format.space_after = Pt(2)
     p_img.paragraph_format.keep_with_next = True
     run = p_img.add_run()
     run.add_picture(img_path, width=Cm(width_cm))
 
     p_cap = doc.add_paragraph()
     p_cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_cap.paragraph_format.line_spacing = 1.15
+    p_cap.paragraph_format.line_spacing = 1.12
     p_cap.paragraph_format.space_before = Pt(0)
-    p_cap.paragraph_format.space_after = Pt(8)
+    p_cap.paragraph_format.space_after = Pt(4)
     r1 = p_cap.add_run(caption_label + " ")
     r1.bold = True
     r1.font.name = "Times New Roman"
@@ -948,10 +948,10 @@ def build_docx():
     add_table_caption(doc, "Tabel L1.", "Sepuluh Ruas Koridor Nyata Berperingkat Tertinggi pada Tiga Simpul Transit Jakarta (Data OSM + SRTM)")
     add_academic_table(
         doc,
-        headers=["No", "Ruas Jalan (Simpul)", "Tipe", "Panjang", "Elev (m)", "Skor", "dQ (L/s)", "CAPEX (Jt)", "Rp10M"],
+        headers=["No", "Ruas Jalan (Simpul)", "Tipe", "Panjang", "Elev (m)", "Skor", "dQ (L/s)", "CAPEX", "Rp10M"],
         rows=top10_rows,
-        col_widths_cm=[0.7, 4.3, 1.3, 1.3, 1.2, 1.1, 1.3, 1.4, 1.4],
-        font_size=9.2,
+        col_widths_cm=[0.65, 3.85, 1.30, 1.48, 1.15, 1.05, 1.30, 1.42, 1.80],
+        font_size=9.0,
         align_right_cols={0, 3, 4, 5, 6, 7},
     )
 
@@ -994,7 +994,7 @@ def build_docx():
         add_figure(
             doc,
             ws1,
-            width_cm=11.6,
+            width_cm=10.4,
             caption_label="Gambar L1.",
             caption_desc="Halaman awal aplikasi web TEDUH-FLOW dengan ringkasan metrik waktu nyata 60 koridor Jakarta dan fitur unggah CSV/JSON."
         )
@@ -1002,7 +1002,7 @@ def build_docx():
         add_figure(
             doc,
             ws2,
-            width_cm=11.6,
+            width_cm=10.4,
             caption_label="Gambar L2.",
             caption_desc="Antarmuka mesin optimasi anggaran MILP TEDUH-FLOW yang membandingkan alokasi optimal terhadap baseline protokol serta ekspor laporan CSV/JSON."
         )
